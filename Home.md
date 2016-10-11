@@ -1,5 +1,5 @@
 Welcome to the CC_John wiki!
 
-Creative Coding									John Ceballos
-Show review 1
+show review 1
+
 	The interactive show I saw was “The Immersion Room” at Cooper Hewitt. the whole museum is clearly welcome to interactivity since when you sign in at the front desk of Cooper Hewitt they hand you a smart pen. “The Immersion Room” is a small room in which you can use your smart pen to draw out a design, whatever design you draw out can then be created into a pattern and projected onto the walls surrounding you. The idea behind it seems to be pretty simple and easily executable once the dimensions of the room and the proper calibration for the projectors is determined. I can imagine the code is someone thing like: when mouseDragged(){ draw lines within 100 pixel square } and then when “finished” button is pressed(){ make whatever is in the square printed across whole background }. It is pretty well executed and actually decently “immersive” however light does pour in from where the door is which takes a way a little. Cooper Hewitt also has other interactive pieces such as “Text4baby: Text Messages for a Healthy Pregnancy and Baby’s First Year”, a piece in which a smart phone is propped up and the viewer is allowed to search through it. This piece is less coding related but shows us an interesting take on interaction.
